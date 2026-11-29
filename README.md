@@ -1,1 +1,69 @@
-# DSA-practice
+
+# 237. Left Rotate Array by K Places
+
+## Problem Statement
+Given an array of integers and an integer K, rotate the array to the left by K positions.
+
+## Example
+
+**Input:**
+```text
+nums = [1, 2, 3, 4, 5]
+k = 2
+```
+
+**Output:**
+```text
+[3, 4, 5, 1, 2]
+```
+
+## Approach: Reversal Algorithm
+
+1. Reverse the first K elements.
+2. Reverse the remaining elements.
+3. Reverse the entire array.
+
+## Java Code
+
+```java
+class Solution {
+    public void rotateArray(int[] nums, int k) {
+
+        int n = nums.length;
+
+        if (n == 0) return;
+
+        k = k % n;
+
+        reverse(nums, 0, k - 1);
+        reverse(nums, k, n - 1);
+        reverse(nums, 0, n - 1);
+    }
+
+    public void reverse(int[] nums, int start, int end) {
+
+        for (int i = start; i < end; i++, end--) {
+            int temp = nums[i];
+            nums[i] = nums[end];
+            nums[end] = temp;
+        }
+    }
+}
+```
+
+## Complexity Analysis
+
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+
+## Key Concepts Learned
+
+- Array manipulation
+- Reversal Algorithm
+- Swapping elements
+- Java methods
+- Time and Space Complexity
+
+## Conclusion
+
+Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O(n) time and O(1) extra space.

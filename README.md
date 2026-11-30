@@ -67,3 +67,15 @@ class Solution {
 ## Conclusion
 
 Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O(n) time and O(1) extra space.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->

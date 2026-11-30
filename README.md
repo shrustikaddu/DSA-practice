@@ -74,6 +74,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
+| [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -90,4 +91,8 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shrustikaddu/DSA-practice/tree/master/0002-add-two-numbers) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->

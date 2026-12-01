@@ -89,6 +89,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shrustikaddu/DSA-practice/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/shrustikaddu/DSA-practice/tree/master/0007-reverse-integer) |
 ## Recursion
 |  |
 | ------- |

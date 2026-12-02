@@ -78,6 +78,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+| [1470-shuffle-the-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |

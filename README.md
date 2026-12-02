@@ -77,6 +77,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -104,6 +105,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -116,4 +118,28 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->

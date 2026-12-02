@@ -75,6 +75,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/shrustikaddu/DSA-practice/tree/master/0485-max-consecutive-ones) |
@@ -107,6 +108,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 ## Sorting

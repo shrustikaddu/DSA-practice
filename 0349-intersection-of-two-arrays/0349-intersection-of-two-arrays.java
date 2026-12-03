@@ -1,28 +1,21 @@
-import java.util.*;
-
 class Solution {
     public int[] intersection(int[] nums1, int[] nums2) {
-
-        HashSet<Integer> set = new HashSet<>();
-        HashSet<Integer> result = new HashSet<>();
-
-        for (int x : nums1) {
-            set.add(x);
+        HashSet<Integer> set =new HashSet<>();
+        HashSet<Integer>  ans =new HashSet<>();
+        for(int i=0;i<nums1.length;i++){
+            set.add(nums1[i]);
         }
-
-        for (int x : nums2) {
-            if (set.contains(x)) {
-                result.add(x);
-            }
+        for(int j=0;j<nums2.length;j++){
+            if(set.contains(nums2[j]))
+            ans.add(nums2[j]);
         }
+        
+        int[] result = new int[ans.size()] ;
+        int k = 0;
+for (int num : ans) {
+    result[k] = num;
+    k++;
+    
 
-        int[] ans = new int[result.size()];
-        int i = 0;
-
-        for (int x : result) {
-            ans[i++] = x;
-        }
-
-        return ans;
     }
-}
+    return result;}}

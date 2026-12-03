@@ -78,6 +78,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
+| [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/shrustikaddu/DSA-practice/tree/master/0485-max-consecutive-ones) |
@@ -89,6 +90,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 ## Linked List
@@ -120,6 +122,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 ## String

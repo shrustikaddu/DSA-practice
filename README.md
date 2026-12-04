@@ -78,6 +78,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -90,6 +91,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -123,6 +125,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -139,6 +142,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
 |  |
@@ -168,4 +172,12 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

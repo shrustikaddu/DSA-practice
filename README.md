@@ -115,6 +115,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
@@ -135,6 +136,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
+| [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
 ## Trie
 |  |

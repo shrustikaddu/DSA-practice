@@ -78,6 +78,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
@@ -180,4 +181,8 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->

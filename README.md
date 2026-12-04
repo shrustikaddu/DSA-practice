@@ -81,6 +81,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/shrustikaddu/DSA-practice/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/shrustikaddu/DSA-practice/tree/master/0485-max-consecutive-ones) |
@@ -187,4 +188,8 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/shrustikaddu/DSA-practice/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->

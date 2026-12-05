@@ -91,6 +91,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1470-shuffle-the-array) |
+| [1480-running-sum-of-1d-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -200,6 +201,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/shrustikaddu/DSA-practice/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1480-running-sum-of-1d-array) |
 ## Stack
 |  |
 | ------- |

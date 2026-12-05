@@ -120,6 +120,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
@@ -143,6 +144,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
@@ -195,6 +197,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0516-longest-palindromic-subsequence](https://github.com/shrustikaddu/DSA-practice/tree/master/0516-longest-palindromic-subsequence) |
 ## Prefix Sum
@@ -212,4 +215,8 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->

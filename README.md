@@ -142,6 +142,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
+| [0516-longest-palindromic-subsequence](https://github.com/shrustikaddu/DSA-practice/tree/master/0516-longest-palindromic-subsequence) |
 ## Trie
 |  |
 | ------- |
@@ -191,6 +192,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0516-longest-palindromic-subsequence](https://github.com/shrustikaddu/DSA-practice/tree/master/0516-longest-palindromic-subsequence) |
 ## Prefix Sum
 |  |
 | ------- |

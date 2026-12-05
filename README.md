@@ -88,6 +88,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0485-max-consecutive-ones](https://github.com/shrustikaddu/DSA-practice/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/shrustikaddu/DSA-practice/tree/master/1929-concatenation-of-array) |
@@ -203,8 +204,10 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->

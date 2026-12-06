@@ -80,6 +80,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/shrustikaddu/DSA-practice/tree/master/0238-product-of-array-except-self) |
@@ -185,6 +186,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0136-single-number) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 ## Counting
 |  |

@@ -77,6 +77,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrustikaddu/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -130,6 +131,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |

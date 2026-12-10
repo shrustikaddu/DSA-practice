@@ -149,6 +149,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/shrustikaddu/DSA-practice/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
 | [0516-longest-palindromic-subsequence](https://github.com/shrustikaddu/DSA-practice/tree/master/0516-longest-palindromic-subsequence) |
@@ -212,6 +213,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shrustikaddu/DSA-practice/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrustikaddu/DSA-practice/tree/master/0503-next-greater-element-ii) |
 ## Monotonic Stack
@@ -223,4 +225,8 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shrustikaddu/DSA-practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->

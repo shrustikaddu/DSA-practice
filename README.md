@@ -85,6 +85,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/shrustikaddu/DSA-practice/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/shrustikaddu/DSA-practice/tree/master/0485-max-consecutive-ones) |
@@ -102,6 +103,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/shrustikaddu/DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
@@ -115,6 +117,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0002-add-two-numbers](https://github.com/shrustikaddu/DSA-practice/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shrustikaddu/DSA-practice/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
@@ -133,6 +136,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/shrustikaddu/DSA-practice/tree/master/0493-reverse-pairs) |
 ## Sorting
@@ -142,6 +146,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0169-majority-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrustikaddu/DSA-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrustikaddu/DSA-practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shrustikaddu/DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 ## String
@@ -190,6 +195,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 |  |
 | ------- |
 | [0136-single-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/shrustikaddu/DSA-practice/tree/master/0645-set-mismatch) |
 ## Counting
 |  |

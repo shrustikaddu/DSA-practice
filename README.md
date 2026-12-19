@@ -76,6 +76,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | [0001-two-sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/shrustikaddu/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shrustikaddu/DSA-practice/tree/master/0035-search-insert-position) |
@@ -127,6 +128,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shrustikaddu/DSA-practice/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/shrustikaddu/DSA-practice/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shrustikaddu/DSA-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shrustikaddu/DSA-practice/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/shrustikaddu/DSA-practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/shrustikaddu/DSA-practice/tree/master/0283-move-zeroes) |

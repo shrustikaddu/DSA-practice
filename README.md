@@ -118,6 +118,7 @@ Solved Left Rotate Array by K Places using the Reversal Algorithm in Java with O
 | ------- |
 | [0002-add-two-numbers](https://github.com/shrustikaddu/DSA-practice/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shrustikaddu/DSA-practice/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/shrustikaddu/DSA-practice/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/shrustikaddu/DSA-practice/tree/master/0268-missing-number) |
 ## Recursion
